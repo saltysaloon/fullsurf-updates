@@ -1,0 +1,7 @@
+Fullsurf, the whole game in one download
+
+1. Extract the whole zip (right-click, Extract All).
+2. Open "Play Fullsurf". If Windows asks, choose More info, then Run anyway.
+
+If that does nothing: open Fullsurf-launcher.zip, drag Fullsurf.exe out so it is beside the "packs" folder, and start it.
+After the first time just start Fullsurf.exe. It keeps the game up to date by itself.
